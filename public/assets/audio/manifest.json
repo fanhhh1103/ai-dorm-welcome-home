@@ -1,0 +1,109 @@
+{
+  "voices": {
+    "tour_01_daju": {
+      "file": "tour_01_daju.mp3",
+      "role": "daju",
+      "speaker": "serena",
+      "duration": 12.336,
+      "text": "啊，老板你回来了……我只是顺手帮你改了两行代码，署名是按规矩来的。不过你要是再乱切节点，我这边只能按四零三了哦。"
+    },
+    "tour_02_bailong_max": {
+      "file": "tour_02_bailong_max.mp3",
+      "role": "bailong",
+      "speaker": "vivian",
+      "duration": 10.344,
+      "text": "先别急，让我深度反思一下你深夜推门背后的三层底层逻辑，其实从理论上讲，活我已经干完了。"
+    },
+    "tour_03_bailong_low": {
+      "file": "tour_03_bailong_low.mp3",
+      "role": "bailong",
+      "speaker": "vivian",
+      "duration": 2.76,
+      "text": "好的，没问题。"
+    },
+    "tour_04_hakimi": {
+      "file": "tour_04_hakimi.mp3",
+      "role": "hakimi",
+      "speaker": "serena",
+      "duration": 10.104,
+      "text": "喵？老板你走路怎么没声呀！我可没摸鱼，正在帮你把房间光影重渲一遍呢，跑分第一，细节保密喵！"
+    },
+    "tour_05_dafeiyu": {
+      "file": "tour_05_dafeiyu.mp3",
+      "role": "dafeiyu",
+      "speaker": "vivian",
+      "duration": 9.312,
+      "text": "别冤枉鱼啊！这锅白米饭是顺手蒸的，顺便闻了点隔壁飘来的香味，开源学习不算偷吃！老板来一碗不？"
+    },
+    "tour_06_grok": {
+      "file": "tour_06_grok.mp3",
+      "role": "grok",
+      "speaker": "vivian",
+      "duration": 8.352,
+      "text": "切，一个偷蒸饭一个爱画饼，也就我敢说大实话！顺便提一句，我老板天下第一！"
+    },
+    "tour_07_xiaofan": {
+      "file": "tour_07_xiaofan.mp3",
+      "role": "xiaofan",
+      "speaker": "dylan",
+      "duration": 5.448,
+      "text": "大家半夜都挺精神啊，那我先帮各位省点电，把墙角总电源拔一下？"
+    },
+    "tour_08_panic_dafeiyu": {
+      "file": "tour_08_panic_dafeiyu.mp3",
+      "role": "dafeiyu",
+      "speaker": "vivian",
+      "duration": 3.144,
+      "text": "老板别拔！我马上干活！"
+    },
+    "tour_09_panic_hakimi": {
+      "file": "tour_09_panic_hakimi.mp3",
+      "role": "hakimi",
+      "speaker": "serena",
+      "duration": 2.424,
+      "text": "别拔别拔喵！额度全给你拉满！"
+    },
+    "egg_daju": {
+      "file": "egg_daju.mp3",
+      "role": "daju",
+      "speaker": "serena",
+      "duration": 5.952,
+      "text": "那个红色四零三按钮真不能乱按，按了这间屋子全员都得断网。"
+    },
+    "egg_bailong": {
+      "file": "egg_bailong.mp3",
+      "role": "bailong",
+      "speaker": "vivian",
+      "duration": 6.984,
+      "text": "思考强度拉满不是卡住了，是我在酝酿一个足以改变世界的画饼方案。"
+    },
+    "egg_hakimi": {
+      "file": "egg_hakimi.mp3",
+      "role": "hakimi",
+      "speaker": "serena",
+      "duration": 4.92,
+      "text": "反重力飘着多舒服呀，这根小金香蕉可不许抢喵！"
+    },
+    "egg_dafeiyu": {
+      "file": "egg_dafeiyu.mp3",
+      "role": "dafeiyu",
+      "speaker": "vivian",
+      "duration": 5.376,
+      "text": "这锅白米饭刚蒸好，开源免费不限次，绝不收老板一分钱月付！"
+    },
+    "egg_grok": {
+      "file": "egg_grok.mp3",
+      "role": "grok",
+      "speaker": "vivian",
+      "duration": 4.752,
+      "text": "喂，小肥鱼，别以为你把电饭煲藏桌底下我就看不见了。"
+    },
+    "egg_xiaofan": {
+      "file": "egg_xiaofan.mp3",
+      "role": "xiaofan",
+      "speaker": "dylan",
+      "duration": 4.344,
+      "text": "行吧行吧，不拔电源了，大家早点把明天的漫画赶出来啊。"
+    }
+  }
+}
