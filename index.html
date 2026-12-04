@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Welcome Home · 深夜推开 AI 娘休息室 (B08)</title>
+  <script type="module" crossorigin src="./assets/index-Bv_L7d1d.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-D8YhQTIX.css">
+</head>
+<body>
+  <div id="app">
+    <canvas id="scene-canvas"></canvas>
+
+    <!-- 403 红色警报与电源闪烁全屏叠加层 -->
+    <div id="fx-overlay" class="fx-overlay"></div>
+
+    <!-- 开屏极简 Welcome Home 推门覆盖层（致敬 @chetaslua 经典首帧） -->
+    <div id="title-screen" class="title-screen">
+      <div class="title-content">
+        <div class="title-clock">02:30 AM · AI DORM ROOM</div>
+        <h1 class="title-main">Welcome Home</h1>
+        <p class="title-sub">深夜推开 AI 娘休息室 · 3D 绑骨实机互动剧场</p>
+        <div class="title-actions">
+          <button id="btn-start-tour" class="btn-primary">
+            <span class="btn-dot"></span>
+            推门查岗（6 角色有声巡演）
+          </button>
+          <button id="btn-start-free" class="btn-secondary">
+            自由进屋探索
+          </button>
+        </div>
+        <div class="title-hint">WASD 漫游 · 拖拽环视 · 点击角色与道具触发配音彩蛋 · H 隐藏控制栏</div>
+      </div>
+    </div>
+
+    <!-- 左上角极简氛围标牌 -->
+    <div id="hud-corner" class="hud-corner hidden">
+      <div class="corner-badge">
+        <span class="rec-dot"></span>
+        <span id="hud-clock">02:30 AM</span>
+        <span class="sep">·</span>
+        <span id="hud-mood">深夜暖灯</span>
+      </div>
+      <div id="hud-zone" class="corner-zone">玄关 · 准备查岗</div>
+    </div>
+
+    <!-- 交互指向浮标 -->
+    <div id="hover-pill" class="hover-pill hidden">
+      <span id="hover-icon">✦</span>
+      <span id="hover-text">点击互动</span>
+    </div>
+
+    <!-- 角色状态浮动反馈条（例如 403 警告 / 思考强度 LOW / 蒸馏+1024） -->
+    <div id="toast-banner" class="toast-banner hidden">
+      <span id="toast-tag" class="toast-tag">彩蛋</span>
+      <span id="toast-msg"></span>
+    </div>
+
+    <!-- 底部电影级配音字幕 -->
+    <div id="subtitle-box" class="subtitle-box hidden">
+      <div class="subtitle-header">
+        <span id="sub-speaker" class="sub-speaker">大橘 · Claude</span>
+        <span id="sub-meta" class="sub-meta">书桌电脑区</span>
+      </div>
+      <div id="sub-text" class="sub-text"></div>
+    </div>
+
+    <!-- 底部快捷操作栏（按 H 隐藏以纯净录屏） -->
+    <div id="control-bar" class="control-bar hidden">
+      <button class="ctrl-btn accent" data-action="tour" id="ctrl-tour"><kbd>P</kbd> 查岗巡演</button>
+      <span class="ctrl-div"></span>
+      <button class="ctrl-btn" data-cam="daju"><kbd>1</kbd> 大橘</button>
+      <button class="ctrl-btn" data-cam="bailong"><kbd>2</kbd> 白龙</button>
+      <button class="ctrl-btn" data-cam="hakimi"><kbd>3</kbd> 哈基米</button>
+      <button class="ctrl-btn" data-cam="dafeiyu"><kbd>4</kbd> 大肥鱼</button>
+      <button class="ctrl-btn" data-cam="grok"><kbd>5</kbd> Grok</button>
+      <button class="ctrl-btn warn" data-cam="power"><kbd>6</kbd> 总电源</button>
+      <span class="ctrl-div"></span>
+      <button class="ctrl-btn" data-action="mood" id="ctrl-mood"><kbd>L</kbd> 光影</button>
+      <button class="ctrl-btn" data-action="graybox" id="ctrl-gray"><kbd>B</kbd> 灰盒</button>
+      <button class="ctrl-btn active" data-action="voice" id="ctrl-voice"><kbd>V</kbd> 配音</button>
+      <button class="ctrl-btn active" data-action="mute" id="ctrl-mute"><kbd>M</kbd> 音效</button>
+      <button class="ctrl-btn" data-action="hide" id="ctrl-hide"><kbd>H</kbd> 隐藏栏</button>
+    </div>
+  </div>
+
+</body>
+</html>
